@@ -1,0 +1,20 @@
+{
+  "modelVersion": "2.0",
+  "trainedAt": "2026-06-04T15:50:41.312Z",
+  "totalExamples": 100,
+  "uniqueSkills": 25,
+  "acceptCount": 65,
+  "rejectCount": 35,
+  "skillWeights": {
+    "react": 0.85,
+    "node.js": 0.8,
+    "python": 0.75,
+    "javascript": 0.7,
+    "html": 0.55,
+    "css": 0.55,
+    "mongodb": 0.7,
+    "aws": 0.75,
+    "docker": 0.7,
+    "git": 0.6
+  }
+}
